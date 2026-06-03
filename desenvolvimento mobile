@@ -1,0 +1,44 @@
+import React from 'react';
+import { View, Text, StyleSheet, Image } from 'react-native';
+export default function App() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.tutulo}> Meu App Mobile </Text>
+      <Text> Desenvolvedor Mobile </Text>
+      <Image
+        source={{
+          uri:'https://picsum.photos/200',
+        }}
+        style={{
+          width: 200,
+          heigth: 200,
+        }}
+      />
+    <Image
+    style={styles.foto}
+    source={require('./assets/snack-icon.png')}
+    />
+    </View>
+
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: 'purple',
+  },
+  tutulo: {
+    fonteSize: 24,
+    color: '#fff',
+    fontWeight: 'bold',
+    marginBottom: 10,
+  },
+  foto: {
+    width: 150,
+    height:150,
+    
+  }
+});
